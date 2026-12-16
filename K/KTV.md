@@ -28,7 +28,7 @@ DIY KTV created by Charlih Chen so far :)
 
 | No | YouTube Cover | Singer | Song | Uploaded Date | Viewed |
 |:---|:---|:---|:---|:---:|:---:|
-| 1 | <a href="https://www.youtube.com/watch?v=bDpQe6I-oYs"><img src="https://img.youtube.com/vi/bDpQe6I-oYs/0.jpg" alt="YouTube Video" width="100" height="50"></a> | 邱振哲 | [哈囉](https://youtu.be/bDpQe6I-oYs) | Sep 14, 2026 | 104 |
+| 1 | <a href="https://www.youtube.com/watch?v=bDpQe6I-oYs"><img src="https://img.youtube.com/vi/bDpQe6I-oYs/0.jpg" alt="YouTube Video" width="100" height="50"></a> | 邱振哲 | [哈囉](https://youtu.be/bDpQe6I-oYs) | Sep 14, 2026 | 105 |
 | 2 | <a href="https://www.youtube.com/watch?v=T64lABTf854"><img src="https://img.youtube.com/vi/T64lABTf854/0.jpg" alt="YouTube Video" width="100" height="50"></a> | 中央少年廣播合唱團 | [送別](https://youtu.be/T64lABTf854) | Sep 9, 2026 | 51 |
 
 ## 2025
@@ -36,7 +36,7 @@ DIY KTV created by Charlih Chen so far :)
 | No | YouTube Cover | Singer | Song | Uploaded Date | Viewed |
 |:---|:---|:---|:---|:---:|:---:|
 | 1 | <a href="https://www.youtube.com/watch?v=aljggaOHjW0"><img src="https://img.youtube.com/vi/aljggaOHjW0/0.jpg" alt="YouTube Video" width="100" height="50"></a> | 林憶蓮 feats.<br> 林俊傑 | [江南](https://youtu.be/aljggaOHjW0) | Nov 29, 2025 | 165 |
-| 2 | <a href="https://www.youtube.com/watch?v=Lc6bH3WNhmA"><img src="https://img.youtube.com/vi/Lc6bH3WNhmA/0.jpg" alt="YouTube Video" width="100" height="50"></a> | 音樂磁場 | [我愛你這樣深](https://youtu.be/Lc6bH3WNhmA) | Nov 5, 2025 | 718 |
+| 2 | <a href="https://www.youtube.com/watch?v=Lc6bH3WNhmA"><img src="https://img.youtube.com/vi/Lc6bH3WNhmA/0.jpg" alt="YouTube Video" width="100" height="50"></a> | 音樂磁場 | [我愛你這樣深](https://youtu.be/Lc6bH3WNhmA) | Nov 5, 2025 | 720 |
 | 3 | <a href="https://www.youtube.com/watch?v=tiVfj4syqHc"><img src="https://img.youtube.com/vi/tiVfj4syqHc/0.jpg" alt="YouTube Video" width="100" height="50"></a> | 黃于恩<br>溫妮<br>Winni | [青春修煉手冊](https://youtu.be/tiVfj4syqHc) | Oct 24, 2025 | 62 |
 | 4 | <a href="https://www.youtube.com/watch?v=qZIf4ATvyC4"><img src="https://img.youtube.com/vi/qZIf4ATvyC4/0.jpg" alt="YouTube Video" width="100" height="50"></a> | Tiffany | [All This Time](https://youtu.be/qZIf4ATvyC4) | Jul 5, 2026 | 27 |
 | 5 | <a href="https://www.youtube.com/watch?v=Kuy3xXdNjIE"><img src="https://img.youtube.com/vi/Kuy3xXdNjIE/0.jpg" alt="YouTube Video" width="100" height="50"></a> | Glee Cast | [Arthur's Theme<br>(Best That You Can Do) ver2](https://youtu.be/Kuy3xXdNjIE) | Jun 29, 2025 | 20 |
