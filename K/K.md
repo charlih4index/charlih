@@ -32,3 +32,18 @@ Read more →
 :::
 
 ::::
+
+## song json
+
+```
+song
+  {
+    "title": "用心良苦",
+    "singer": "張宇",
+    "writer": "十一郎",
+    "language": "國語",
+    "tag#1": "國語精選",
+    "tag#2": "原聲原影",
+    "id": "1"
+  }
+```
